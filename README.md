@@ -1,2 +1,1 @@
-# itskov-test-images
-Иллюстрации к учебным вопросам для TestMaker
+# 1Cimages
